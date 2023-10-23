@@ -64,7 +64,7 @@ If “Srf Attach” was checked, you must add a `srfAttach` node.
 | Is Rigid              | True                                                                 |
 
 ## Additional configuration
-1. Click on “Add Component” > “Module_Drag”.
+1. **Add Module Drag**: click on “Add Component” > “Module_Drag”.
 1. Depending on what kind of part you are making, you may also want to check one or more of the following pages.
    - [Engine configuration (TODO)](engine-configuration)
    - [RCS Port configuration (TODO)](rcs-port-configuration)
