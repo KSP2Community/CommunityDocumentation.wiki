@@ -9,7 +9,7 @@ Project initialization
 
 Part modeling and texturing
 
-Importing the part into Unity
+[Configuring the part in Unity](Configuring-the-part-in-Unity)
 
 ## How to read KSP2 source code?
 
