@@ -7,7 +7,7 @@
 ## Setting up the scene
 1. Open Unity Hub.
 1. Open the Unity project.
-1. Click on the three points in the Hierarchy menu then “Add a new scene”.
+1. Click on the three dots in the Hierarchy menu then “Add a new scene”.
 1. Right-click on the scene > Save Scene.
 1. Save the scene in the Asset folder of the Unity project.
 1. In the Asset folder, create a folder for the mod.
