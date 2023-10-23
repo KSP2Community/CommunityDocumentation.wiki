@@ -1,4 +1,4 @@
-[Previous: Back to Configuring the part in Unity](Configuring-the-part-in-Unity)
+[<<<< Back to Configuring the part in Unity](Configuring-the-part-in-Unity)
 
 # Configuring the mesh
 
