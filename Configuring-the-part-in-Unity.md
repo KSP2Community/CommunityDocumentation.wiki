@@ -4,6 +4,10 @@
 > * Having installed Unity  
 > * Having initialized the Unity project
 
+> More resources  
+> * Tutorial for creating a part in Unity : [Tutorial: My First Part](https://luxstice.notion.site/Tutorial-My-First-Part-5f0cf456d7f4443d8c92658c7cc58314)  
+> * Tutorial for configuring a part in Unity : [How to create parts for KSP2](https://www.youtube.com/watch?v=9fQg-oMqcH8)
+
 ## Setting up the scene
 1. Open Unity Hub.
 1. Open the Unity project.
@@ -71,7 +75,3 @@ For a codeless mod, enter the values as follows, where XXX = the mod's name.
 | --------------- | --------------------------------------------------------------|
 | LocalBuildPath  | Library/com.unity.addressables/aa/Windows/StandaloneWindows64 |
 | LocalLoadedPath | {SpaceWarpPaths.XXX}/addressables/StandaloneWindows64         |
-
-> More resources  
-> * Tutorial for creating a part in Unity : [Tutorial: My First Part](https://luxstice.notion.site/Tutorial-My-First-Part-5f0cf456d7f4443d8c92658c7cc58314)  
-> * Tutorial for configuring a part in Unity : [How to create parts for KSP2](https://www.youtube.com/watch?v=9fQg-oMqcH8)
