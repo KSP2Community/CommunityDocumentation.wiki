@@ -66,18 +66,18 @@ If “Srf Attach” was checked, you must add a `srfAttach` node.
 ## Additional configuration
 1. Click on “Add Component” > “Module_Drag”.
 1. Depending on what kind of part you are making, you may also want to check one or more of the following pages.
-   - [Engine configuration (TODO)]()
-   - [RCS Port configuration (TODO)]()
-   - [Resource Holder configuration (TODO)]()
-   - [Decoupler configuration (TODO)]()
-   - [Electric Charge Generator configuration (TODO)]()
-   - [Crewed part configuration (TODO)]()
-   - [Command part configuration (TODO)]()
-   - [Reaction Wheel part configuration (TODO)]()
-   - [Antenna part configuration (TODO)]()
-   - [Light caster part configuration (TODO)]()
-   - [Solar panel part configuration (TODO)]()
-   - [Heatshield configuration (TODO)]()
+   - [Engine configuration (TODO)](engine-configuration)
+   - [RCS Port configuration (TODO)](rcs-port-configuration)
+   - [Resource Holder configuration (TODO)](resource-holder-configuration)
+   - [Decoupler configuration (TODO)](decoupler-configuration)
+   - [Electric Charge Generator configuration (TODO)](electric-charge-generator-configuration)
+   - [Crewed part configuration (TODO)](crewed-part-configuration)
+   - [Command part configuration (TODO)](command-part-configuration)
+   - [Reaction Wheel part configuration (TODO)](reaction-wheel-part-configuration)
+   - [Antenna part configuration (TODO)](antenna-part-configuration)
+   - [Light caster part configuration (TODO)](light-caster-part-configuration)
+   - [Solar panel part configuration (TODO)](solar-panel-part-configuration)
+   - [Heatshield configuration (TODO)](heatshield-configuration)
 1. **Apply Options**: select the root part and in the Inspector window near the top on the Prefab line, click the Overrides dropdown and choose “Apply All”. If this option is not available, then you’ve got nothing you need to do here. Move along, move along.
 1. **Save JSON**: at the bottom of the “Core Part Data” panel, click on “Save Part JSON”.
 1. **Generate prefab**: move the root object to the Asset folder in the project window. This generates a prefab.
