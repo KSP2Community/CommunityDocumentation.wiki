@@ -11,6 +11,10 @@ Welcome to the KSP2 Community Documentation. You will find hosted here a number 
 
 [Configuring the part in Unity](Configuring-the-part-in-Unity)
 
+Building and deploying the mode (TODO)
+
+Debugging the mod in KSP2 (TODO)
+
 ## How to read KSP2 source code?
 How to read KSP2 source code? (TODO)
 
