@@ -11,6 +11,8 @@ Welcome to the KSP2 Community Documentation. You will find hosted here a number 
 
 [Configuring the part in Unity](Configuring-the-part-in-Unity)
 
+[Adding a part icon (TODO)](adding-a-part-icon)
+
 Building and deploying the mode (TODO)
 
 Debugging the mod in KSP2 (TODO)
