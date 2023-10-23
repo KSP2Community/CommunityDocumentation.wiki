@@ -1,3 +1,5 @@
+This page is only for part mod. If your mod don't include parts, you can skip what follows.
+
 # Configuring the part in Unity
 
 > Prerequisites  
@@ -41,8 +43,8 @@
 > Note  
 >  * Materials should not have shaders.
 
-## Mesh configuration
-Follow this instructions: Mesh configuration.
+## Configuring the mesh
+Follow this instructions: [Configuring the mesh](Configuring-the-mesh).
 
 ## Configuring the addressables
 ### Creating the addressables
