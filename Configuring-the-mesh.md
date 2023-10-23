@@ -84,4 +84,4 @@ If “Srf Attach” was checked, you must add a `srfAttach` node.
 1. **Save JSON**: at the bottom of the “Core Part Data” panel, click on “Save Part JSON”.
 1. **Generate prefab**: move the root object to the Asset folder in the project window. This generates a prefab.
 
-[Next: Back to Configuring the part in Unity](Configuring-the-part-in-Unity)
+[Next: Configuring the addressables](Configuring-the-part-in-Unity#configuring-the-addressables)
