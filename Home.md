@@ -19,4 +19,4 @@ Debugging the mod in KSP2 (TODO)
 How to read KSP2 source code? (TODO)
 
 ## Annex
-[List of categories/family (TODO)](List-of-categories-family)
+[List of categories/families (TODO)](List-of-categories-families)
