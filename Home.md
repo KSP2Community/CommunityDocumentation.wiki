@@ -4,8 +4,11 @@ Welcome to the KSP2 Community Documentation. You will find hosted here a number 
 
 ## How to make a KSP2 mod?
 Setting up the development environment
+
 Project initialization
+
 Part modeling and texturing
+
 Importing the part into Unity
 
 ## How to read KSP2 source code?
