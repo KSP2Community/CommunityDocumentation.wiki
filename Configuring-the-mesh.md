@@ -1,3 +1,5 @@
+[Previous: Back to Configuring the part in Unity](Configuring-the-part-in-Unity)
+
 # Configuring the mesh
 
 This part will have to be repeated for each mesh of your mod.
