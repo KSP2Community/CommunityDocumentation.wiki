@@ -79,4 +79,4 @@ For a codeless mod, enter the values as follows, where XXX = the mod's name.
 | LocalBuildPath  | Library/com.unity.addressables/aa/Windows/StandaloneWindows64 |
 | LocalLoadedPath | {SpaceWarpPaths.XXX}/addressables/StandaloneWindows64         |
 
-[Next: Building and deploying the mode]
+[Next: Adding a part icon](adding-a-part-icon)
