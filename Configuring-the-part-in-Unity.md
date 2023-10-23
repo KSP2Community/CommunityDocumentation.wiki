@@ -35,13 +35,14 @@ This page is only for part mod. If your mod don't include parts, you can skip wh
 1. Use the “Transform” panel to optionally modify the position, rotation and size of the mesh.
 1. Right click on the mesh > Prefab > Unpack completely.
 1. Select all colliders.
-1. In the Inspector window, delete the “Mesh Renderer” component.
-1. Click on “Add Component” > “Mesh Collider”.
-1. Check “Convex”.
+1. In the Inspector window:
+   - Delete the “Mesh Renderer” component.
+   - Click on “Add Component” > “Mesh Collider”.
+   - Check “Convex”.
 1. Repeat the operation for all meshes.
 
-> Note  
->  * Materials should not have shaders.
+> [!NOTE]
+> Materials should not have shaders.
 
 ## Configuring the mesh
 Follow this instructions: [Configuring the mesh](Configuring-the-mesh).
